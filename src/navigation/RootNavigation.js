@@ -13,7 +13,7 @@ import EditarPerfilLaboral from '../screens/EditarPerfilLaboral';
 import LoginScreen from '../AuthStack/LoginScreen';
 import PlanesScreen from '../screens/PlanesScreen';
 import DetalleNovedad from '../components/DetalleNovedad';
-import CrearCuentaScreen from '../AuthStack/CrearCuentaScreen';
+import PostulacionesRecibidas from '../screens/PostulacionesRecibidas';
 import CrearPerfilLaboral from '../screens/CrearPerfilLaboral';
 
 const Stack = createNativeStackNavigator();
@@ -101,6 +101,11 @@ const RootNavigation = ({ navigation }) => {
       <Stack.Screen
         name="CrearPerfilLaboral"
         component={CrearPerfilLaboral}
+        
+      />
+     <Stack.Screen
+        name="PostulacionesRecibidas"
+        component={PostulacionesRecibidas}
         
       />
 

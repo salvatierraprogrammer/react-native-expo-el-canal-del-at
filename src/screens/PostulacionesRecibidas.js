@@ -59,7 +59,13 @@ export default function PostulacionesRecibida() {
           return acc;
         }, {});
 
-        setPostulaciones(Object.values(grouped));
+        const ordenadas = Object.values(grouped).sort((a, b) => {
+        const fechaA = a.fechaEnvio?.toMillis?.() || 0;
+        const fechaB = b.fechaEnvio?.toMillis?.() || 0;
+        return fechaB - fechaA; // 🔥 más nueva primero
+      });
+
+      setPostulaciones(ordenadas);
         setLoading(false);
       }, (err) => {
         console.log(err);

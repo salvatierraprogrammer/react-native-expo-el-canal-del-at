@@ -27,8 +27,10 @@ export default function HomeHeaderBanner() {
       <TouchableOpacity
         activeOpacity={0.9}
         style={styles.banner}
-        onPress={() => navigation.navigate('Planes')}
+        onPress={() => navigation.navigate('Home')}
       >
+     
+
         <View style={styles.bannerContent}>
           <Text style={styles.bannerText}>
             Versión gratuita

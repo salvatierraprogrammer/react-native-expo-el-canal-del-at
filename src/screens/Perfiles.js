@@ -47,14 +47,11 @@ const Perfiles = () => {
   const Header = () => (
     <View>
       <Text style={styles.title}>Buscar Acompañante Terapéutico</Text>
-
-      <Text style={styles.subTitle}>Zonas</Text>
       <FlatList
         data={zona}
+        horizontal                         // 👈 CLAVE
         keyExtractor={item => item}
-        numColumns={2}
-        scrollEnabled={false}
-        columnWrapperStyle={{ justifyContent: 'space-between' }}
+        showsHorizontalScrollIndicator={false}
         contentContainerStyle={{ paddingHorizontal: 12 }}
         renderItem={({ item }) => (
           <PerfilesAtItem

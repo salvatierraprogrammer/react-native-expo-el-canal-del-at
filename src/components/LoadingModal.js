@@ -5,8 +5,10 @@ import {
   Text,
   StyleSheet,
   ActivityIndicator,
+  Image,
 } from 'react-native';
-import { MaterialCommunityIcons } from '@expo/vector-icons';
+
+import logo from '../../assets/logo.png';
 
 export default function LoadingModal({
   visible,
@@ -22,12 +24,12 @@ export default function LoadingModal({
     >
       <View style={styles.overlay}>
         <View style={styles.card}>
-          {/* Ícono calmado */}
-          <MaterialCommunityIcons
-            name="brain"
-            size={36}
-            color="#32EE88"
-            style={{ marginBottom: 12 }}
+          
+          {/* LOGO */}
+          <Image
+            source={logo}
+            style={styles.logo}
+            resizeMode="contain"
           />
 
           {/* Spinner */}
@@ -45,6 +47,7 @@ export default function LoadingModal({
     </Modal>
   );
 }
+
 const styles = StyleSheet.create({
   overlay: {
     flex: 1,
@@ -64,6 +67,11 @@ const styles = StyleSheet.create({
     shadowOpacity: 0.12,
     shadowRadius: 10,
     shadowOffset: { width: 0, height: 4 },
+  },
+  logo: {
+    width: 70,
+    height: 70,
+    marginBottom: 12,
   },
   title: {
     fontSize: 16,

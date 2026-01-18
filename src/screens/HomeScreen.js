@@ -116,6 +116,15 @@ const HomeScreen = () => {
             <Text style={styles.cardText}>Mis publicaciones</Text>
             <Entypo name="list" size={22} color="#333" />
           </TouchableOpacity>
+          <TouchableOpacity
+            style={styles.cardButton}
+            onPress={() => navigation.navigate('PostulacionesRecibidas')}
+          >
+            <Text style={styles.cardText}>Postulaciones Recibidas</Text>
+            <Entypo name="list" size={22} color="#333" />
+          </TouchableOpacity>
+
+          
         </View>
       )}
     </>

@@ -175,6 +175,11 @@ const CustomDrawerContent = ({ navigation }) => {
             text="Perfil Reclutador"
             onPress={() => navigation.navigate('reclutador')}
           />
+                    <DrawerItem
+            icon="document-text-outline"
+            text="Mis Postulaciones"
+            onPress={() => navigation.navigate('misPostulaciones')}
+          />
             <DrawerItem
             icon="person-outline"
             text="Postulaciones Recibida"
@@ -185,6 +190,7 @@ const CustomDrawerContent = ({ navigation }) => {
             text="Panel Admin"
             onPress={() => Alert.alert('Panel Admin')}
           />
+          
 
         </>
       )}
